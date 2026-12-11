@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="650" viewBox="0 0 900 650" fill="none" role="img" aria-labelledby="title description">
+  <title id="title">Skills and tools</title>
+  <desc id="description">A categorized grid of programming languages, frameworks and runtimes, databases, and design tools.</desc>
+  <defs>
+    <linearGradient id="panel" x1="20" y1="0" x2="880" y2="650" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#111A2B"/>
+      <stop offset="1" stop-color="#171D32"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="898" height="648" rx="22" fill="url(#panel)" stroke="#37435D"/>
+  <circle cx="850" cy="50" r="118" fill="#6EDBC9" fill-opacity=".045"/>
+  <circle cx="54" cy="603" r="110" fill="#9B8BFA" fill-opacity=".04"/>
+
+  <text x="30" y="37" fill="#AEBBD0" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="2.2">LANGUAGES</text>
+  <path d="M30 48h840" stroke="#FFFFFF" stroke-opacity=".09"/>
+
+  <g transform="translate(30 62)">
+    <rect width="198" height="58" rx="12" fill="#FFFFFF" fill-opacity=".045" stroke="#FFFFFF" stroke-opacity=".08"/>
+    <rect x="9" y="8" width="42" height="42" rx="10" fill="#F89820" fill-opacity=".18"/>
+    <text x="30" y="35" text-anchor="middle" fill="#FFC46E" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="800">J</text>
+    <text x="63" y="36" fill="#F1F5FC" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="650">Java</text>
+  </g>
+  <g transform="translate(248 62)">
+    <rect width="198" height="58" rx="12" fill="#FFFFFF" fill-opacity=".045" stroke="#FFFFFF" stroke-opacity=".08"/>
+    <rect x="9" y="8" width="42" height="42" rx="10" fill="#4B8BBE" fill-opacity=".2"/>
+    <text x="30" y="34" text-anchor="middle" fill="#83C9F4" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800">Py</text>
+    <text x="63" y="36" fill="#F1F5FC" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="650">Python</text>
+  </g>
+  <g transform="translate(466 62)">
+    <rect width="198" height="58" rx="12" fill="#FFFFFF" fill-opacity=".045" stroke="#FFFFFF" stroke-opacity=".08"/>
+    <rect x="9" y="8" width="42" height="42" rx="10" fill="#659AD3" fill-opacity=".19"/>
+    <text x="30" y="34" text-anchor="middle" fill="#9CC8FF" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800">C++</text>
+    <text x="63" y="36" fill="#F1F5FC" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="650">C++</text>
+  </g>
+  <g transform="translate(684 62)">
+    <rect width="198" height="58" rx="12" fill="#FFFFFF" fill-opacity=".045" stroke="#FFFFFF" stroke-opacity=".08"/>
+    <rect x="9" y="8" width="42" height="42" rx="10" fill="#9B76D8" fill-opacity=".2"/>
+    <text x="30" y="34" text-anchor="middle" fill="#C5A9FF" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800">C#</text>
+    <text x="63" y="36" fill="#F1F5FC" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="650">C#</text>
+  </g>
+  <g transform="translate(30 132)">
+    <rect width="198" height="58" rx="12" fill="#FFFFFF" fill-opacity=".045" stroke="#FFFFFF" stroke-opacity=".08"/>
+    <rect x="9" y="8" width="42" height="42" rx="10" fill="#777BB4" fill-opacity=".22"/>
+    <text x="30" y="34" text-anchor="middle" fill="#B5B8F2" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="800">PHP</text>
+    <text x="63" y="36" fill="#F1F5FC" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="650">PHP</text>
+  </g>
+  <g transform="translate(248 132)">
+    <rect width="198" height="58" rx="12" fill="#FFFFFF" fill-opacity=".045" stroke="#FFFFFF" stroke-opacity=".08"/>
+    <rect x="9" y="8" width="42" height="42" rx="10" fill="#E8C93C" fill-opacity=".18"/>
+    <text x="30" y="34" text-anchor="middle" fill="#FFE881" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800">JS</text>
+    <text x="63" y="36" fill="#F1F5FC" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="650">JavaScript</text>
+  </g>
+
+  <text x="30" y="231" fill="#AEBBD0" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="2.2">FRAMEWORKS &amp; RUNTIMES</text>
+  <path d="M30 242h840" stroke="#FFFFFF" stroke-opacity=".09"/>
+
+  <g transform="translate(30 256)">
+    <rect width="198" height="58" rx="12" fill="#FFFFFF" fill-opacity=".045" stroke="#FFFFFF" stroke-opacity=".08"/>
+    <rect x="9" y="8" width="42" height="42" rx="10" fill="#57C4D0" fill-opacity=".19"/>
+    <circle cx="30" cy="29" r="11" stroke="#8CEAF0" stroke-width="1.5"/>
+    <circle cx="30" cy="29" r="4" fill="#8CEAF0"/>
+    <ellipse cx="30" cy="29" rx="5" ry="11" stroke="#8CEAF0" stroke-width="1.2" transform="rotate(55 30 29)"/>
+    <ellipse cx="30" cy="29" rx="5" ry="11" stroke="#8CEAF0" stroke-width="1.2" transform="rotate(-55 30 29)"/>
+    <text x="63" y="36" fill="#F1F5FC" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="650">React.js</text>
+  </g>
+  <g transform="translate(248 256)">
+    <rect width="198" height="58" rx="12" fill="#FFFFFF" fill-opacity=".045" stroke="#FFFFFF" stroke-opacity=".08"/>
+    <rect x="9" y="8" width="42" height="42" rx="10" fill="#78BB4B" fill-opacity=".18"/>
+    <text x="30" y="35" text-anchor="middle" fill="#A7E27E" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800">JS</text>
+    <text x="63" y="36" fill="#F1F5FC" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="650">Node.js</text>
+  </g>
+  <g transform="translate(466 256)">
+    <rect width="198" height="58" rx="12" fill="#FFFFFF" fill-opacity=".045" stroke="#FFFFFF" stroke-opacity=".08"/>
+    <rect x="9" y="8" width="42" height="42" rx="10" fill="#AEB4C3" fill-opacity=".14"/>
+    <text x="30" y="35" text-anchor="middle" fill="#D6DCE8" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800">Ex</text>
+    <text x="63" y="36" fill="#F1F5FC" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="650">Express.js</text>
+  </g>
+  <g transform="translate(684 256)">
+    <rect width="198" height="58" rx="12" fill="#FFFFFF" fill-opacity=".045" stroke="#FFFFFF" stroke-opacity=".08"/>
+    <rect x="9" y="8" width="42" height="42" rx="10" fill="#1EAA79" fill-opacity=".17"/>
+    <text x="30" y="35" text-anchor="middle" fill="#70E0B5" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800">Dj</text>
+    <text x="63" y="36" fill="#F1F5FC" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="650">Django</text>
+  </g>
+  <g transform="translate(30 326)">
+    <rect width="198" height="58" rx="12" fill="#FFFFFF" fill-opacity=".045" stroke="#FFFFFF" stroke-opacity=".08"/>
+    <rect x="9" y="8" width="42" height="42" rx="10" fill="#F06555" fill-opacity=".18"/>
+    <text x="30" y="35" text-anchor="middle" fill="#FF9B8E" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800">L</text>
+    <text x="63" y="36" fill="#F1F5FC" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="650">Laravel</text>
+  </g>
+
+  <text x="30" y="426" fill="#AEBBD0" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="2.2">DATABASES</text>
+  <path d="M30 437h840" stroke="#FFFFFF" stroke-opacity=".09"/>
+
+  <g transform="translate(30 451)">
+    <rect width="198" height="58" rx="12" fill="#FFFFFF" fill-opacity=".045" stroke="#FFFFFF" stroke-opacity=".08"/>
+    <rect x="9" y="8" width="42" height="42" rx="10" fill="#E99A35" fill-opacity=".18"/>
+    <text x="30" y="34" text-anchor="middle" fill="#FFC66F" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="800">SQL</text>
+    <text x="63" y="36" fill="#F1F5FC" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="650">MySQL</text>
+  </g>
+  <g transform="translate(248 451)">
+    <rect width="198" height="58" rx="12" fill="#FFFFFF" fill-opacity=".045" stroke="#FFFFFF" stroke-opacity=".08"/>
+    <rect x="9" y="8" width="42" height="42" rx="10" fill="#4C9BDD" fill-opacity=".18"/>
+    <text x="30" y="34" text-anchor="middle" fill="#98CFFF" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="800">PG</text>
+    <text x="63" y="36" fill="#F1F5FC" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="650">PostgreSQL</text>
+  </g>
+  <g transform="translate(466 451)">
+    <rect width="198" height="58" rx="12" fill="#FFFFFF" fill-opacity=".045" stroke="#FFFFFF" stroke-opacity=".08"/>
+    <rect x="9" y="8" width="42" height="42" rx="10" fill="#4FB889" fill-opacity=".17"/>
+    <text x="30" y="34" text-anchor="middle" fill="#8DE0B4" font-family="Segoe UI, Arial, sans-serif" font-size="10" font-weight="800">MDB</text>
+    <text x="63" y="36" fill="#F1F5FC" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="650">MongoDB</text>
+  </g>
+
+  <text x="30" y="551" fill="#AEBBD0" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="2.2">DESIGN</text>
+  <path d="M30 562h840" stroke="#FFFFFF" stroke-opacity=".09"/>
+
+  <g transform="translate(30 576)">
+    <rect width="198" height="58" rx="12" fill="#FFFFFF" fill-opacity=".045" stroke="#FFFFFF" stroke-opacity=".08"/>
+    <rect x="9" y="8" width="42" height="42" rx="10" fill="#A779EF" fill-opacity=".18"/>
+    <circle cx="26" cy="21" r="6" fill="#F179A8"/>
+    <circle cx="26" cy="36" r="6" fill="#F7A16B"/>
+    <circle cx="36" cy="21" r="6" fill="#A482F4"/>
+    <circle cx="36" cy="36" r="6" fill="#64D7BC"/>
+    <text x="63" y="36" fill="#F1F5FC" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="650">Figma</text>
+  </g>
+</svg>
