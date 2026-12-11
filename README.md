@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/profile-motion.gif" alt="Decorative animated banner with a teal and violet line on a dark background." width="100%">
+<img src="assets/profile-orbit.gif" alt="A circular profile portrait centered inside a ring of programming and tool logos gently orbiting around it." width="100%">
 
 <h1>Behabitu Behailu</h1>
 
@@ -8,7 +8,7 @@
 
 <p><a href="https://github.com/Behabtu-1221?tab=repositories">Explore all repositories</a></p>
 
-<sub>The banner is decorative; repository details and languages are listed below.</sub>
+<sub>Your GitHub profile photo and technology logos are self-hosted; the skills are also listed in text below.</sub>
 
 </div>
 
