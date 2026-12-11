@@ -59,6 +59,8 @@
 
 <img src="assets/skills-toolkit.svg" alt="Skills and tools: Languages: Java, Python, C++, C#, PHP, JavaScript. Frameworks and runtimes: React.js, Node.js, Express.js, Django, Laravel. Databases: MySQL, PostgreSQL, MongoDB. Design: Figma." width="100%">
 
+<sub>Brand logos from <a href="https://devicon.dev/">Devicon</a>; icon assets are stored locally with their <a href="assets/skills/LICENSE">MIT license</a>.</sub>
+
 <details>
 <summary>View skills as text</summary>
 
