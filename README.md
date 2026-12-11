@@ -53,11 +53,21 @@
 </tbody>
 </table>
 
-## Languages
+## Skills & tools
 
-`JavaScript` &nbsp; `Python` &nbsp; `PHP`
+<p>Languages, frameworks, databases, and design tools I have worked with.</p>
 
-<sub>Languages shown where GitHub lists a primary language for these public repositories.</sub>
+<img src="assets/skills-toolkit.svg" alt="Skills and tools: Languages: Java, Python, C++, C#, PHP, JavaScript. Frameworks and runtimes: React.js, Node.js, Express.js, Django, Laravel. Databases: MySQL, PostgreSQL, MongoDB. Design: Figma." width="100%">
+
+<details>
+<summary>View skills as text</summary>
+
+- **Languages:** Java, Python, C++, C#, PHP, JavaScript
+- **Frameworks & runtimes:** React.js, Node.js, Express.js, Django, Laravel
+- **Databases:** MySQL, PostgreSQL, MongoDB
+- **Design:** Figma
+
+</details>
 
 <div align="center">
 
