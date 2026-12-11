@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="180" viewBox="0 0 600 180" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="24" y1="0" x2="580" y2="180" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#19152D"/>
+      <stop offset="1" stop-color="#40284C"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="57" y1="35" x2="155" y2="143" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E6B8FF"/>
+      <stop offset="1" stop-color="#B278E9"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="180" rx="18" fill="url(#bg)"/>
+  <circle cx="550" cy="20" r="94" fill="#D598FF" fill-opacity=".09"/>
+  <circle cx="534" cy="160" r="62" fill="#D598FF" fill-opacity=".05"/>
+  <path d="M205 22v136M230 22v136M255 22v136M280 22v136M305 22v136M330 22v136M355 22v136M380 22v136M405 22v136M430 22v136M455 22v136M480 22v136M505 22v136M530 22v136M555 22v136" stroke="#F3E4FF" stroke-opacity=".045"/>
+  <rect x="49" y="36" width="112" height="108" rx="19" fill="#171224" fill-opacity=".5" stroke="#DAA5FF" stroke-opacity=".34"/>
+  <path d="M72 120h66v8H72zm7-8 9-17 10 8 10-25 13 12 13-21 8 43H79Z" fill="url(#accent)" fill-opacity=".92"/>
+  <path d="m98 79 9-12 10 13-8 6-11-7Z" fill="#EEDCFF"/>
+  <circle cx="92" cy="80" r="2.5" fill="#2C1740"/>
+  <path d="M71 136h68" stroke="#EEDCFF" stroke-opacity=".48" stroke-width="2" stroke-linecap="round"/>
+</svg>
